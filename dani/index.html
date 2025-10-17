@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Dani Tindaon</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+      
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #ffffff;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        nav {
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        section {
+            margin-bottom: 70px;
+        }
+
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        img {
+            max-width: 200px;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+            margin-top: 15px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .gallery img {
+            width: calc(33.333% - 10px);
+            border-radius: 10px;
+        }
+
+        form {
+            display: grid;
+            gap: 15px;
+            max-width: 400px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, textarea {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Selamat Datang di Portofolio Saya</h1>
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#liburan">Liburan Saya</a>
+        <a href="#pendaftaran">Pendaftaran</a>
+    </nav>
+
+    <main>
+        <section id="beranda">
+            <h2>Halo, saya Dani Tindaon</h2>
+            <p>
+                Saya Adalah Mahasiswa Universitas Advent Indonesia (UNAI) yang sedang menempuh pendikan di jurusan sistem informasi.
+                 Saya senang mengambil jurusan ini karena saya suka mempelajari dunia teknologi IT. Selamat datang di portofolio saya:)
+            </p>
+            <img src="poto.jpg" alt="Foto Dani Tindaon">
+        </section>
+
+        <section id="tentang">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah mahasiswa yang suka dengan belajar dunia IT walaupun pusing dikit hehhe.</p>
+
+            <h3>Hobi</h3>
+            <ul>
+                <li>Sepak bola/futsal</li>
+                <li>Berenang</li>
+                <li>lari marathon</li>
+            </ul>
+
+            <h3>minat</h3>
+            <ol>
+                <li>Pengembangan Website</li>
+                <li>Belajar hal-hal baru di bidang teknologi</li>
+                <li>Mendapatkan pengalaman kerja di bidang IT</li>
+            </ol>
+        </section>
+
+        <section id="liburan">
+            <h2>Liburan Saya</h2>
+            <p>foto liburan saya lumayan menarik berbagai hal saya lakukan untuk mengurangi rasa bosan pada saat libur panjang</p>
+            <div class="gallery">
+                <img src="puto.jpg" alt="foto selfie 1">
+                <img src="tufo.jpg" alt="bersama teman1">
+                <img src="los.jpg" alt="bersama teman 2">
+                <img src="sikon.jpg" alt="pemandangan 1">
+                <img src="sifo.jpg" alt="pemandangan2">
+                <img src="sikon.jpg" alt="pemandangan3">
+                <img src="sofi.jpg" alt="Pemandangan 4">
+            </div>
+        </section>
+
+        <section id="pendaftaran">
+            <h2>Formulir Pendaftaran</h2>
+            <form>
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+                <label for="tgl">Tanggal Lahir:</label>
+                <input type="date" id="tgl" name="tgl" required>
+
+                <label for="telp">Nomor Telepon:</label>
+                <input type="tel" id="telp" name="telp" placeholder="08xxxxxxxxxx" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+
+                <label for="alamat">Alamat:</label>
+                <textarea id="alamat" name="alamat" rows="3" placeholder="Masukkan alamat Anda"></textarea>
+
+                <label for="kota">Kota:</label>
+                <input type="text" id="kota" name="kota">
+
+                <label for="kodepos">Kode Pos:</label>
+                <input type="text" id="kodepos" name="kodepos">
+
+                <button type="submit">Kirim</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Dani Tindaon. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
